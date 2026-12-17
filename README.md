@@ -40,10 +40,10 @@ npm run build
 npm run preview
 ```
 
-The deployable static site is generated in `dist/`. Vite can build with a repository subpath when configured through `base` in `vite.config.js`.
+The deployable static site is generated in `dist/`. Asset URLs are relative, so the build works from a domain root, a GitHub Pages repository subpath, or a custom-domain subpath without changing the base path.
 
 ## GitHub Pages
 
 1. Run `npm run build`.
 2. Publish the contents of `dist/` to the repository's `gh-pages` branch, or configure a GitHub Actions Pages workflow.
-3. If hosted below a repository subpath, set Vite `base` to `/repository-name/`.
+3. Keep the configured relative Vite base (`./`) so assets load from the published subpath.
