@@ -1,0 +1,17 @@
+{
+  "name": "shadowbound-the-lost-kingdom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A complete 2D pixel-art adventure game built with Phaser 3",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "devDependencies": {
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  }
+}
